@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Futuristic portfolio showcasing skills, projects, experience, and contact information">
+    <title>Portfolio | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">PORTFOLIO</span>
+                <div class="logo-glow"></div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Connect</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section hero-section">
+        <div class="stars"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">I am</span>
+                        <span class="title-line gradient-text">Ashish Singh</span>
+                    </h1>
+                    <p class="hero-subtitle">Software Development Engineer • Backend Specialist</p>
+                    <p class="hero-description">
+                        Building scalable backend architectures and AI-driven solutions to solve real-world
+                        complexities.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hologram-container">
+                        <div class="hologram-ring ring-1"></div>
+                        <div class="hologram-ring ring-2"></div>
+                        <div class="hologram-ring ring-3"></div>
+                        <div class="hologram-core"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Core</span> Competencies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-title">Languages</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3 class="skill-title">Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">☁️</div>
+                    <h3 class="skill-title">Cloud & DevOps</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">GCP</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Nginx</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3 class="skill-title">Database</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Redis</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3 class="skill-title">Observability</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Kafka</span>
+                        <span class="skill-tag">Coralogix</span>
+                        <span class="skill-tag">Otel</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🤖</div>
+                    <h3 class="skill-title">AI & CS</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">DSA</span>
+                        <span class="skill-tag">System Design</span>
+                        <span class="skill-tag">RPA</span>
+                    </div>
+                    <div class="skill-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Projects</span> & Publications
+            </h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-type">Project</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Testaurant</h3>
+                        <p class="project-description">
+                            A FastAPI-based Testcase Executor Dashboard replacing legacy systems with no-code test
+                            creation, one-click execution, and centralized management.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">ReactJS</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-type">Research</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">INFINIMIND AI</h3>
+                        <p class="project-description">
+                            Research on supercharging user expediency using AI and RPA, integrating NLP and ensemble
+                            learning for intelligent user interactions.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">UiPath</span>
+                        </div>
+                        <a href="https://ieeexplore.ieee.org/document/10426475" target="_blank"
+                            class="project-link">Read Paper →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Professional</span> Journey
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Aug 2024 - Present</div>
+                        <h3 class="timeline-title">Software Development Engineer</h3>
+                        <h4 class="timeline-company">Lendingkart</h4>
+                        <p class="timeline-description">
+                            • Authored HLDs/LLDs for critical backend flows including PAN/GST integration and UCIC
+                            generation.<br>
+                            • Led RBI compliance initiatives by revamping core UCIC logic and implementing Kafka-based
+                            audit frameworks.<br>
+                            • Optimized case allocation logic with a dynamic prioritization strategy and fallback
+                            mechanisms.
+                        </p>
+                        <div class="timeline-skills">
+                            <span class="timeline-tag">Java</span>
+                            <span class="timeline-tag">Spring Boot</span>
+                            <span class="timeline-tag">Kafka</span>
+                            <span class="timeline-tag">System Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Aug 2023 - Aug 2024</div>
+                        <h3 class="timeline-title">Software Development Engineer Intern</h3>
+                        <h4 class="timeline-company">Lendingkart</h4>
+                        <p class="timeline-description">
+                            • Containerized admin repositories using Docker/Kubernetes and implemented CI/CD
+                            pipelines.<br>
+                            • Migrated 250+ microservices to GCP and optimized log volumes by 60%.<br>
+                            • Developed generic metrics pusher for monitoring cron job latency using OpenTelemetry.
+                        </p>
+                        <div class="timeline-skills">
+                            <span class="timeline-tag">GCP</span>
+                            <span class="timeline-tag">Docker</span>
+                            <span class="timeline-tag">Kubernetes</span>
+                            <span class="timeline-tag">Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Education</span> Academy
+            </h2>
+            <div class="education-card">
+                <div class="education-header">
+                    <div class="education-logo">🎓</div>
+                    <div class="education-info">
+                        <h3 class="education-degree">B.Tech in Computer Science</h3>
+                        <h4 class="education-college">Sri Eshwar College of Engineering</h4>
+                        <p class="education-duration">July 2020 – June 2024</p>
+                    </div>
+                    <div class="education-grade">
+                        <span class="grade-label">CGPA</span>
+                        <span class="grade-value">8.5</span>
+                    </div>
+                </div>
+                <p class="education-location">Coimbatore, Tamil Nadu</p>
+                <div class="education-glow"></div>
+            </div>
+            <div class="education-card">
+                <div class="education-header">
+                    <div class="education-logo">🎓</div>
+                    <div class="education-info">
+                        <h3 class="education-degree">12th</h3>
+                        <h4 class="education-college">Vedanta Academy</h4>
+                        <p class="education-duration">April 2020</p>
+                    </div>
+                    <div class="education-grade">
+                        <span class="grade-label">Percentage</span>
+                        <span class="grade-value">69%</span>
+                    </div>
+                </div>
+                <p class="education-location">Coimbatore, Tamil Nadu</p>
+                <div class="education-glow"></div>
+            </div>
+            <div class="education-card">
+                <div class="education-header">
+                    <div class="education-logo">🎓</div>
+                    <div class="education-info">
+                        <h3 class="education-degree">10th</h3>
+                        <h4 class="education-college">Vedanta Academy</h4>
+                        <p class="education-duration">April 2018</p>
+                    </div>
+                    <div class="education-grade">
+                        <span class="grade-label">Percentage</span>
+                        <span class="grade-value">73%</span>
+                    </div>
+                </div>
+                <p class="education-location">Coimbatore, Tamil Nadu</p>
+                <div class="education-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Let's</span> Connect
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Get in Touch</h3>
+                    <p class="contact-text">
+                        Interested in collaboration or have a project in mind?
+                        Feel free to reach out through any of these channels.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:ashishsingh.web3@gmail.com" class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-details">
+                                <div class="method-label">Email</div>
+                                <div class="method-value">ashishsingh.web3@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/ashish-singh-39127b288" class="contact-method" target="_blank">
+                            <div class="method-icon">💼</div>
+                            <div class="method-details">
+                                <div class="method-label">LinkedIn</div>
+                                <div class="method-value">ashish-singh-39127b288</div>
+                            </div>
+                        </a>
+                        <a href="tel:+919361504398" class="contact-method">
+                            <div class="method-icon">📞</div>
+                            <div class="method-details">
+                                <div class="method-label">Phone</div>
+                                <div class="method-value">+91-9361504398</div>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Optimized-Brute-Forcer?tab=repositories" class="contact-method"
+                            target="_blank">
+                            <div class="method-icon">💻</div>
+                            <div class="method-details">
+                                <div class="method-label">GitHub</div>
+                                <div class="method-value">Optimized-Brute-Forcer</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder=" "
+                                required></textarea>
+                            <label for="message" class="form-label">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message
+                            <span class="btn-glow"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2024 Portfolio. Crafted with passion and innovation.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
